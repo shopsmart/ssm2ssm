@@ -31,6 +31,7 @@
 /aws/service/global-infrastructure/regions/me-south-1=me-south-1
 /aws/service/global-infrastructure/regions/mx-central-1=mx-central-1
 /aws/service/global-infrastructure/regions/sa-east-1=sa-east-1
+/aws/service/global-infrastructure/regions/sa-west-1=sa-west-1
 /aws/service/global-infrastructure/regions/us-east-1=us-east-1
 /aws/service/global-infrastructure/regions/us-east-2=us-east-2
 /aws/service/global-infrastructure/regions/us-gov-east-1=us-gov-east-1
